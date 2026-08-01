@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Yanfei Li — PhD student researching multimodal perception, spatial intelligence, and autonomous driving." />
+    <meta name="theme-color" content="#07111f" />
+    <title>Yanfei Li · Multimodal Perception & Spatial Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Yanfei Li — home"><span>YL</span><i></i></a>
+      <nav id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#pulse">Pulse</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="nav-contact" href="mailto:12545001@mail.sustech.edu.cn">Let's talk <span>↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Exploring intelligent perception</p>
+          <h1>Building machines that<br /><em>understand space.</em></h1>
+          <p class="hero-lead">I'm <strong>Yanfei Li (李彦飞)</strong>, a PhD student working at the intersection of multimodal perception, spatial intelligence, and autonomous driving.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#publications">Explore my work <span>↓</span></a>
+            <a class="button ghost" href="https://github.com/deyang2000" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span>Shenzhen, China</span>
+            <span>SUSTech · SLAI</span>
+            <span>Open to research conversations</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Animated spatial perception illustration">
+          <div class="radar-stage">
+            <div class="radar-grid"></div>
+            <div class="radar-ring ring-one"></div>
+            <div class="radar-ring ring-two"></div>
+            <div class="radar-ring ring-three"></div>
+            <div class="radar-sweep"></div>
+            <div class="radar-node node-a"><span>V</span><small>vision</small></div>
+            <div class="radar-node node-b"><span>3D</span><small>space</small></div>
+            <div class="radar-node node-c"><span>M</span><small>modal</small></div>
+            <div class="portrait-wrap">
+              <img src="https://avatars.githubusercontent.com/u/129513825?v=4" alt="Portrait of Yanfei Li" />
+            </div>
+            <div class="coordinate-chip chip-a">x 22.54<br />y 11.08</div>
+            <div class="coordinate-chip chip-b">PERCEPTION<br /><b>ACTIVE</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Research topics">
+        <div class="ticker-track">
+          <span>Multimodal Perception</span><i>✦</i><span>Spatial Intelligence</span><i>✦</i><span>3D Scene Understanding</span><i>✦</i><span>Autonomous Driving</span><i>✦</i>
+          <span aria-hidden="true">Multimodal Perception</span><i aria-hidden="true">✦</i><span aria-hidden="true">Spatial Intelligence</span><i aria-hidden="true">✦</i><span aria-hidden="true">3D Scene Understanding</span><i aria-hidden="true">✦</i><span aria-hidden="true">Autonomous Driving</span><i aria-hidden="true">✦</i>
+        </div>
+      </section>
+
+      <section id="about" class="section-shell split-section">
+        <div class="section-index reveal"><span>01</span><p>About</p></div>
+        <div class="about-content reveal">
+          <h2>I turn multimodal signals into <em>coherent 3D worlds.</em></h2>
+          <div class="about-grid">
+            <p>My research focuses on robust representations that help intelligent systems perceive, reason about, and interact with complex environments. I am especially interested in vision-language models, cooperative perception, occupancy understanding, and generative simulation.</p>
+            <p>I am currently pursuing a PhD in Computer Science and Technology at the Shenzhen Loop Area Institute and Southern University of Science and Technology, advised by Prof. Jianke Zhu and Prof. Yi Gong.</p>
+          </div>
+          <div class="mini-stats">
+            <div><strong>4</strong><span>publications</span></div>
+            <div><strong id="repo-count">5+</strong><span>public repositories</span></div>
+            <div><strong>3D</strong><span>perception focus</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section-shell research-section">
+        <div class="section-heading reveal">
+          <div class="section-index"><span>02</span><p>Research</p></div>
+          <h2>Questions I care about</h2>
+          <p>From raw sensor streams to structured, actionable understanding.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-card reveal">
+            <div class="card-orbit orbit-one" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="card-number">R / 01</span>
+            <h3>Multimodal<br />Perception</h3>
+            <p>Fusing complementary signals across cameras, radar, language, and infrastructure for dependable environmental understanding.</p>
+            <ul><li>Sensor fusion</li><li>VLMs</li><li>Representation learning</li></ul>
+          </article>
+          <article class="research-card feature-card reveal">
+            <div class="card-orbit orbit-two" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <span class="card-number">R / 02</span>
+            <h3>Spatial<br />Intelligence</h3>
+            <p>Learning representations that capture geometry, semantics, and relationships within complex three-dimensional worlds.</p>
+            <ul><li>3D understanding</li><li>Occupancy</li><li>Scene reasoning</li></ul>
+          </article>
+          <article class="research-card reveal">
+            <div class="card-orbit orbit-three" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span class="card-number">R / 03</span>
+            <h3>Autonomous<br />Systems</h3>
+            <p>Building robust perception and simulation systems for connected vehicles and real-world autonomous driving.</p>
+            <ul><li>V2X</li><li>3D detection</li><li>Simulation</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="section-shell publications-section">
+        <div class="section-heading reveal">
+          <div class="section-index"><span>03</span><p>Publications</p></div>
+          <h2>Selected work</h2>
+          <p>Research on cooperative perception, segmentation, and robust 3D understanding.</p>
+        </div>
+        <div class="publication-list">
+          <article class="publication-item reveal">
+            <div class="pub-year">2026</div>
+            <div class="pub-main"><span class="venue">WACV · First author</span><h3>V2XScene: Multi-View Consistent 3D Scene Simulation for Collaborative Perception</h3><p>Yanfei Li et al.</p></div>
+            <a class="pub-link" href="https://openaccess.thecvf.com/content/WACV2026/html/Li_V2XScene_Multi-View_Consistent_3D_Scene_Simulation_for_Collaborative_Perception_WACV_2026_paper.html" target="_blank" rel="noreferrer" aria-label="Open V2XScene paper">↗</a>
+          </article>
+          <article class="publication-item reveal">
+            <div class="pub-year">2025</div>
+            <div class="pub-main"><span class="venue">IJCNN · First author</span><h3>OPSeg: A Generalizable Framework for Open-Vocabulary Point Cloud Segmentation</h3><p>Yanfei Li et al.</p></div>
+            <a class="pub-link" href="https://doi.org/10.1109/IJCNN64981.2025.11228401" target="_blank" rel="noreferrer" aria-label="Open OPSeg paper">↗</a>
+          </article>
+          <article class="publication-item reveal">
+            <div class="pub-year">2025</div>
+            <div class="pub-main"><span class="venue">ICVIP / SPIE · First author</span><h3>Depth-Aware Weather-Enhanced 3D Object Detection for Roadside Infrastructure</h3><p>Yanfei Li et al.</p></div>
+            <a class="pub-link" href="https://doi.org/10.1117/12.3059132" target="_blank" rel="noreferrer" aria-label="Open depth-aware detection paper">↗</a>
+          </article>
+          <article class="publication-item reveal">
+            <div class="pub-year">2024</div>
+            <div class="pub-main"><span class="venue">IEEE Transactions on Electron Devices</span><h3>Research on High-Performance Micro-LED Devices</h3><p>Co-author</p></div>
+            <a class="pub-link" href="https://doi.org/10.1109/TED.2024.3449829" target="_blank" rel="noreferrer" aria-label="Open Micro-LED paper">↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section-shell projects-section">
+        <div class="section-heading reveal">
+          <div class="section-index"><span>04</span><p>Projects</p></div>
+          <h2>Code in the open</h2>
+        </div>
+        <div class="project-grid">
+          <a class="project-card project-feature reveal" href="https://github.com/deyang2000/V2XScene" target="_blank" rel="noreferrer">
+            <span class="project-label">Featured / Simulation</span><h3>V2XScene</h3><p>Multi-view consistent 3D scene simulation for collaborative perception.</p><div class="project-footer"><span>Python</span><b>View repository ↗</b></div>
+          </a>
+          <a class="project-card reveal" href="https://github.com/deyang2000/OpSeg" target="_blank" rel="noreferrer">
+            <span class="project-label">Open vocabulary / 3D</span><h3>OPSeg</h3><p>Generalizable open-vocabulary point cloud segmentation framework.</p><div class="project-footer"><span>Python</span><b>View ↗</b></div>
+          </a>
+          <a class="project-card reveal" href="https://github.com/deyang2000/slai-demo-RadarFACT" target="_blank" rel="noreferrer">
+            <span class="project-label">Demo / Radar</span><h3>RadarFACT</h3><p>Interactive research demonstration for radar-centric perception.</p><div class="project-footer"><span>Demo</span><b>View ↗</b></div>
+          </a>
+          <a class="project-card reveal" href="https://github.com/deyang2000/da3-websocket-live-demo" target="_blank" rel="noreferrer">
+            <span class="project-label">Real-time / 3D</span><h3>DA3 Live Demo</h3><p>WebSocket-based live visualization for perception results.</p><div class="project-footer"><span>Web</span><b>View ↗</b></div>
+          </a>
+        </div>
+      </section>
+
+      <section id="pulse" class="section-shell pulse-section">
+        <div class="section-heading reveal">
+          <div class="section-index"><span>05</span><p>GitHub Pulse</p></div>
+          <h2>Building, testing, iterating.</h2>
+          <p>Public development activity, updated by GitHub.</p>
+        </div>
+        <div class="pulse-grid reveal">
+          <div class="activity-card full-card">
+            <div class="card-topline"><span>Contribution activity</span><span class="live-label"><i></i> LIVE</span></div>
+            <img src="https://github-readme-activity-graph.vercel.app/graph?username=deyang2000&amp;bg_color=00000000&amp;color=8B949E&amp;title_color=58A6FF&amp;line=A78BFA&amp;point=56D9FF&amp;area=true&amp;area_color=16385D&amp;hide_border=true&amp;custom_title=" alt="Yanfei Li's GitHub contribution activity graph" loading="lazy" />
+          </div>
+          <div class="activity-card stat-image"><div class="card-topline"><span>Profile statistics</span><span>01</span></div><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deyang2000&amp;theme=github_dark" alt="Yanfei Li's GitHub statistics" loading="lazy" /></div>
+          <div class="activity-card stat-image"><div class="card-topline"><span>Repository languages</span><span>02</span></div><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deyang2000&amp;theme=github_dark" alt="Languages used across repositories" loading="lazy" /></div>
+        </div>
+        <div class="visitor-row reveal">
+          <div><span class="status-dot"></span><strong>Thanks for visiting.</strong><small>Every curious mind leaves a signal.</small></div>
+          <img src="https://visitor-badge.laobi.icu/badge?page_id=deyang2000.github.io&amp;left_text=VISITORS&amp;left_color=%230d1b2d&amp;right_color=%2358a6ff" alt="Visitor count" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="contact-section section-shell reveal">
+        <p class="eyebrow">Have an interesting research question?</p>
+        <h2>Let's map the<br /><em>unknown.</em></h2>
+        <a class="contact-link" href="mailto:12545001@mail.sustech.edu.cn">12545001@mail.sustech.edu.cn <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#top"><span>YL</span><i></i></a>
+      <p>Designed &amp; built by Yanfei Li · <span id="current-year"></span></p>
+      <div><a href="https://github.com/deyang2000" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:12545001@mail.sustech.edu.cn">Email</a><a href="#top">Back to top ↑</a></div>
+    </footer>
+  </body>
+</html>
